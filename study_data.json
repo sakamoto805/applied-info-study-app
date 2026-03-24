@@ -1,0 +1,32 @@
+{
+  "meta": {
+    "exam_date": "",
+    "a_output_scope_by_domain": {
+      "tech_kiso": 123.0,
+      "tech_algo": 119.0,
+      "tech_comp": 110.0,
+      "tech_syscomp": 136.0,
+      "tech_sw": 126.0,
+      "tech_hw": 66.0,
+      "tech_ui": 21.0,
+      "tech_media": 28.0,
+      "tech_db": 184.0,
+      "tech_net": 160.0,
+      "tech_sec": 264.0,
+      "tech_dev": 110.0,
+      "tech_sw_mgmt": 61.0,
+      "mgt_pm": 107.0,
+      "mgt_sm": 81.0,
+      "mgt_audit": 74.0,
+      "strat_sys": 58.0,
+      "strat_plan": 56.0,
+      "strat_mgmt": 72.0,
+      "strat_tech": 18.0,
+      "strat_bio": 61.0,
+      "strat_corp": 105.0,
+      "strat_law": 86.0
+    },
+    "b_output_scope": 1054.0
+  },
+  "logs": []
+}
